@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 14:52:40 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 16:00:25 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 08:45:13 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	char	*res;
 	size_t	len;
 
+	if (!s1 && !s2)
+		return (NULL);
 	len = ft_strlen(s1) + ft_strlen(s2) + 1;
 	res = ft_calloc(len, sizeof(char));
 	if (!res)

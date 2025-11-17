@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 12:59:43 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 15:57:40 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 08:42:50 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,6 +16,8 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char	*sub;
 
+	if (!s)
+		return (NULL);
 	if (start >= ft_strlen(s))
 	{
 		sub = ft_calloc(1, sizeof(char));

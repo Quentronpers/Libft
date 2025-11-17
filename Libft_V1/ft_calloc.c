@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/10 15:26:37 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/14 10:34:46 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 15:45:14 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,15 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*ptr;
 
-	//if (nmemb > SIZE_MAX / size))
+	if (!nmemb || !size)
+	{
+		ptr = malloc (0);
+		if (!ptr)
+			return (NULL);
+		return (ptr);
+	}
+	if (nmemb > SIZE_MAX / size)
+		return (NULL);
 	ptr = malloc (nmemb * size);
 	if (!ptr)
 		return (NULL);

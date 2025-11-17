@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 10:50:42 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 16:17:29 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 09:47:48 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,13 +17,18 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	char			*res;
 	unsigned int	i;
 
+	if (!s)
+		return (NULL);
 	i = 0;
 	res = ft_calloc(ft_strlen(s) + 1, sizeof(char));
 	if (!res)
 		return (NULL);
 	while (i < ft_strlen(s))
 	{
-		res[i] = (*f)(i, s[i]);
+		if (f)
+			res[i] = (*f)(i, s[i]);
+		else
+			res[i] = s[i];
 		i++;
 	}
 	return (res);

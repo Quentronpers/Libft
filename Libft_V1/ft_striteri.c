@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 11:10:12 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 16:27:14 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 09:51:04 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,8 @@ void	ft_striteri(char *s, void (*f)(unsigned int, char*))
 	i = 0;
 	while (i < ft_strlen(s))
 	{
-		(*f)(i, &s[i]);
+		if (f)
+			(*f)(i, &s[i]);
 		i++;
 	}
 }

@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 15:24:03 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 16:03:42 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 08:45:57 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,6 +22,8 @@ char	*ft_strtrim(char const *s1, char const *set)
 	size_t	stop;
 	char	*res;
 
+	if (!s1)
+		return (NULL);
 	set_len = ft_strlen(set);
 	start = start_trim(s1, set, set_len);
 	stop = stop_trim(s1, set, set_len);

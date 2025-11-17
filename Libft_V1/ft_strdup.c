@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 08:32:47 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 15:55:22 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/17 08:41:39 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ char	*ft_strdup(const char *s)
 	char	*tmp_s;
 	size_t	i;
 
+	if (!s)
+		return (NULL);
 	tmp_s = (char *) s;
 	i = ft_strlen(tmp_s) + 1;
 	dup = ft_calloc(i, sizeof(char));
