@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstdelone.c                                     :+:      :+:    :+:   */
+/*   ft_lstdelone_bonus.c                               :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
+/*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/17 11:47:34 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/17 13:45:51 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/18 10:40:29 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,3 +20,23 @@ void	ft_lstdelone(t_list *lst, void (*del)(void*))
 	}
 	free(lst);
 }
+/*
+void	custom_del(void *noeud)
+{
+	if (noeud)
+	{
+		free(noeud);
+		printf("contenu libéré\n");
+	}
+}
+
+int	main(void)
+{
+	char	*content = ft_strdup("Salut !");
+	t_list	*node;
+
+	node = ft_lstnew(content);
+	printf("content : %s\n", (char *)node->content);
+	ft_lstdelone(node, custom_del);
+	return (0);
+}*/

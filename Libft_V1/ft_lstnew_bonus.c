@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstnew.c                                        :+:      :+:    :+:   */
+/*   ft_lstnew_bonus.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/14 08:32:24 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/14 14:17:42 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/18 09:22:08 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,3 +23,16 @@ t_list	*ft_lstnew(void *content)
 	val->next = NULL;
 	return (val);
 }
+/*
+int	main(void)
+{
+	char	*content = "Salut !";
+	t_list	*node;
+
+	node = ft_lstnew(content);
+	printf("content : %s\n", (char *)node->content);
+	if (node->next == NULL)
+		printf("next est bien NULL");
+	free(node);
+	return (0);
+}*/

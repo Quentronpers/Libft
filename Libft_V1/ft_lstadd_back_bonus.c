@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_lstadd_back.c                                   :+:      :+:    :+:   */
+/*   ft_lstadd_back_bonus.c                             :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
+/*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/17 11:33:19 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/17 13:39:02 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/18 10:21:46 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,3 +24,33 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 	else
 		*lst = new;
 }
+/*
+int	main(void)
+{
+	t_list	*lst = NULL;
+	t_list	*noeud1 = ft_lstnew("noeud1");
+	t_list	*noeud2 = ft_lstnew("noeud2");
+	t_list	*noeud3 = ft_lstnew("noeud3");
+	t_list	*noeud4 = ft_lstnew("noeud4");
+	t_list	*noeud5 = ft_lstnew("noeud5");
+
+	ft_lstadd_back(&lst, noeud5);
+	ft_lstadd_back(&lst, noeud4);
+	ft_lstadd_back(&lst, noeud3);
+	ft_lstadd_back(&lst, noeud2);
+	ft_lstadd_back(&lst, noeud1);
+	printf("Taille de la liste : %d\n", ft_lstsize(lst));
+	printf("last node : %s\n", (char *)ft_lstlast(lst)->content);
+	printf("representatin de la liste : [content ---> next]\n");
+	printf("[%s ---> %s] | ", (char *)lst->content, (char *)lst->next->content);
+	printf("[%s ---> %s] | ", (char *)lst->next->content, (char *)lst->next->next->content);
+	printf("[%s ---> %s] | ", (char *)lst->next->next->content, (char *)lst->next->next->next->content);
+	printf("[%s ---> %s] | ", (char *)lst->next->next->next->content, (char *)lst->next->next->next->next->content);
+	printf("[%s ---> NULL]", (char *)lst->next->next->next->next->content);
+	free(noeud1);
+	free(noeud2);
+	free(noeud3);
+	free(noeud4);
+	free(noeud5);
+	return (0);
+}*/
