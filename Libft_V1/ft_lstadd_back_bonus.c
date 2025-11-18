@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/17 11:33:19 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/18 10:21:46 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/18 10:59:03 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,12 +41,6 @@ int	main(void)
 	ft_lstadd_back(&lst, noeud1);
 	printf("Taille de la liste : %d\n", ft_lstsize(lst));
 	printf("last node : %s\n", (char *)ft_lstlast(lst)->content);
-	printf("representatin de la liste : [content ---> next]\n");
-	printf("[%s ---> %s] | ", (char *)lst->content, (char *)lst->next->content);
-	printf("[%s ---> %s] | ", (char *)lst->next->content, (char *)lst->next->next->content);
-	printf("[%s ---> %s] | ", (char *)lst->next->next->content, (char *)lst->next->next->next->content);
-	printf("[%s ---> %s] | ", (char *)lst->next->next->next->content, (char *)lst->next->next->next->next->content);
-	printf("[%s ---> NULL]", (char *)lst->next->next->next->next->content);
 	free(noeud1);
 	free(noeud2);
 	free(noeud3);
