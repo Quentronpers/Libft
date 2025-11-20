@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/12 15:24:03 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/17 08:45:57 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/20 11:42:02 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,10 @@ char	*ft_strtrim(char const *s1, char const *set)
 
 	if (!s1)
 		return (NULL);
-	set_len = ft_strlen(set);
+	if (set)
+		set_len = ft_strlen(set);
+	else
+		set_len = 0;
 	start = start_trim(s1, set, set_len);
 	stop = stop_trim(s1, set, set_len);
 	if (stop < start)
@@ -48,6 +51,8 @@ static size_t	start_trim(char const *s1, char const *set, size_t set_len)
 
 	start = 0;
 	j = 0;
+	if (!set)
+		return (start);
 	while (j < set_len)
 	{
 		while (s1[start] == set[j])
@@ -66,6 +71,8 @@ static size_t	stop_trim(char const *s1, char const *set, size_t set_len)
 	size_t	j;
 
 	stop = ft_strlen(s1) - 1;
+	if (!set)
+		return (stop + 1);
 	j = 0;
 	while (j < set_len)
 	{

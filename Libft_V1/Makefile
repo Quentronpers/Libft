@@ -6,13 +6,13 @@
 #    By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/11/12 09:39:22 by qdecross          #+#    #+#              #
-#    Updated: 2025/11/17 15:04:23 by qdecross         ###   ########.fr        #
+#    Updated: 2025/11/20 10:59:52 by qdecross         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
 NAME = libft.a
 CC = cc
-CFLAGS += -Wall -Wextra -Werror
+CFLAGS = -Wall -Wextra -Werror
 
 SRC = ft_atoi.c \
 	ft_bzero.c \
@@ -69,17 +69,20 @@ $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
 
 clean:
-	rm -rf $(OBJS) $(BONUS_OBJS)
+	rm -rf $(OBJS) $(BONUS_OBJS) .bonus
 
 fclean: clean
 	rm -f $(NAME)
 
 re: fclean all
 
-#%.o: %.c
-#	$(CC) $(CFLAGS) -o $@ -c $<
+%.o: %.c libft.h
+	$(CC) $(CFLAGS) -c $< -o $@
 
-bonus: $(OBJS) $(BONUS_OBJS)
+bonus: .bonus
+
+.bonus: $(OBJS) $(BONUS_OBJS)
 		ar rcs $(NAME) $(OBJS) $(BONUS_OBJS)
+		@touch .bonus
 
 .PHONY : all clean fclean re bonus

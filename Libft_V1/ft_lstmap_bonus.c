@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstmap_bonus.c                                  :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/17 12:11:46 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/18 11:37:36 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/19 09:17:01 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_ctnt;
 	char	*content;
 
-	if (!lst)
+	if (!lst || !f || !del)
 		return (NULL);
 	new_lst = NULL;
 	while (lst)
@@ -84,7 +84,7 @@ int	main(void)
 	ft_lstadd_back(&lst, noeud3);
 	ft_lstadd_back(&lst, noeud2);
 	ft_lstadd_back(&lst, noeud1);
-	new_lst = ft_lstmap(lst, ft_strtoupper, custom_del);
+	new_lst = ft_lstmap(lst, NULL, custom_del);
 	printf("noeud avant modif : %s\n", (char *)lst->next->content);
 	printf("noeud apres modif : %s\n", (char *)new_lst->next->content);
 	ft_lstclear(&lst, custom_del);

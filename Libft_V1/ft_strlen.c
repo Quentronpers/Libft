@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/06 13:41:01 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/14 09:23:40 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/19 09:17:47 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,6 @@ size_t	ft_strlen(const char *s)
 	size_t	i;
 
 	i = 0;
-	if (!s)
-		return (i);
 	while (s[i] != '\0')
 		i++;
 	return (i);

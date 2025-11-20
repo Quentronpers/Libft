@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: qdecross <qdecross@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/10 08:27:34 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/18 09:20:23 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/19 09:23:38 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,8 +17,6 @@ size_t	ft_strlcpy(char *dst, const char *src, size_t size)
 	size_t	srclen;
 
 	srclen = ft_strlen(src);
-	if (!src)
-		return (0);
 	if (!dst)
 		return (srclen);
 	if (size > srclen + 1)

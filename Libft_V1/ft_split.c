@@ -6,7 +6,7 @@
 /*   By: qdecross <qdecross@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/13 09:48:31 by qdecross          #+#    #+#             */
-/*   Updated: 2025/11/13 13:46:00 by qdecross         ###   ########.fr       */
+/*   Updated: 2025/11/20 11:05:55 by qdecross         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,7 +53,7 @@ static void	word(char *to, char const *from, char charset)
 	to[i] = '\0';
 }
 
-static int	split(char **split, char const *str, char charset)
+static int	splitwriter(char **split, char const *str, char charset)
 {
 	int	i;
 	int	j;
@@ -93,7 +93,7 @@ char	**ft_split(char const *s, char c)
 	result = ft_calloc(w + 1, sizeof(char *));
 	if (!result)
 		return (NULL);
-	if (!split(result, s, c))
+	if (!splitwriter(result, s, c))
 	{
 		i = 0;
 		while (result[i])
